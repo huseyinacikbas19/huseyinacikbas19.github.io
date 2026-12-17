@@ -1,7 +1,6 @@
 OWNERDOMAIN=huseyinacikbas19.github.io
 
 # Google AdMob
-google.com, pub-2875028487250622, DIRECT, f08c47fec0942fa0
 google.com, pub-3924161866592184, DIRECT, f08c47fec0942fa0
 
 # Liftoff (Vungle)
